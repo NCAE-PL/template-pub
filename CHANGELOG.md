@@ -11,6 +11,12 @@
 
 
 
+
+## [0.10.0] - 2026-11-30
+
+### Features
+- **KP TESTS:** New feature in kp tests (#28)
+
 ## [0.9.1] - 2026-11-30
 
 ### Features
