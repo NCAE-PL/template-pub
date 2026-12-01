@@ -14,6 +14,20 @@
 
 
 
+
+## [0.12.0] - 2026-12-01
+
+### Changes
+- ## CHANGELOG bullets (from checked commits)
+
+### Features
+- remove long message
+- remove message
+
+### Bug Fixes
+- add long message
+- message add
+
 ## [0.11.0] - 2026-12-01
 
 ### Changes
