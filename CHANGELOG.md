@@ -12,6 +12,15 @@
 
 
 
+
+## [0.10.1] - 2026-12-01
+
+### Changes
+- ## CHANGELOG bullets (from checked commits)
+
+### Bug Fixes
+- addition, selection of commits in the changelog
+
 ## [0.10.0] - 2026-11-30
 
 ### Features
