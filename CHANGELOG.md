@@ -13,6 +13,18 @@
 
 
 
+
+## [0.11.0] - 2026-12-01
+
+### Changes
+- ## CHANGELOG bullets (from checked commits)
+
+### Features
+- message info clean up
+
+### Bug Fixes
+- message info
+
 ## [0.10.1] - 2026-12-01
 
 ### Changes
