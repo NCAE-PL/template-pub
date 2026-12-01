@@ -15,6 +15,12 @@
 
 
 
+
+## [0.12.1] - 2026-12-01
+
+### Bug Fixes
+- checked commit in promote
+
 ## [0.12.0] - 2026-12-01
 
 ### Changes
