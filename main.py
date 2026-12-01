@@ -13,9 +13,9 @@ app = FastAPI(
 
 @app.get("/")
 def read_root():
-    """Główny endpoint zwracający powitanie podstawowe."""
+    """Główny endpoint zwracający powitanie."""
     return {
-        "message": "Witaj w przykładowym projekcie FastAPI!",
+        "message": "Witaj w  projekcie FastAPI!",
         "status": "sukces",
         "code": 200,
         "service": "pse",
