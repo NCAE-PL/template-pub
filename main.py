@@ -5,7 +5,7 @@ from fastapi import Body, FastAPI
 from __version__ import __version__
 
 app = FastAPI(
-    title="Przykładowy Projekt FastAPI, do testów workflow na GitHub.",
+    title="Przykładowy Projekt FastAPI, do testów workflow na GitHub, domyślny branch --> dev.",
     description="Prosta testowa aplikacja z konfiguracją pyproject.toml",
     version=__version__,
 )

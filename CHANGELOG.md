@@ -18,6 +18,12 @@
 
 
 
+
+## [0.13.2] - 2026-12-07
+
+### Bug Fixes
+- check default branch dev
+
 ## [0.13.1] - 2026-12-01
 
 ### Bug Fixes
