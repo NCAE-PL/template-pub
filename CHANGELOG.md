@@ -20,6 +20,15 @@
 
 
 
+
+## [0.14.0] - 2026-12-14
+
+### Features
+- Added feature 2
+
+### Bug Fixes
+- Fixed bug 3 in kp tests
+
 ## [0.13.3] - 2026-12-07
 
 ### Bug Fixes
